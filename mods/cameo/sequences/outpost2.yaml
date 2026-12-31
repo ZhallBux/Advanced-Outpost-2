@@ -33,7 +33,7 @@ eden_factory_air:
 		Filename: edenUITokamak.png
 		AddExtension: False
 
-eden_air_bomber:
+skylynx_laser:
 	Defaults:
 		Filename: eden_air_bomber.shp
 	idle:
@@ -48,6 +48,7 @@ eden_air_bomber:
 eden_air_bomber_advanced:
 	Defaults:
 		Filename: eden_air_bomber_advanced.shp
+		Scale: 2.0
 	idle:
 		Facings: -16
 		InterpolatedFacings: 64

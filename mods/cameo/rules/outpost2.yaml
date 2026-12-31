@@ -46,7 +46,7 @@ EDEN_FACTORY_AIR:
 		Prerequisites: ~eden_factory_structure
 		Description: Constructs Vehicles
 
-EDEN_AIR_BOMBER:
+SKYLYNX_LASER:
 	Inherits: ^RANeutralPlane
 	Inherits@reload: ^RearmableAircraft
 	Inherits@Template: ^BomberTemplate
@@ -64,7 +64,7 @@ EDEN_AIR_BOMBER:
 	Valued:
 		Cost: 1400
 	Tooltip:
-		Name: Eden Attack Bomber
+		Name: Laser SkyLynx
 	UpdatesPlayerStatistics:
 		AddToArmyValue: true
 	Health:
@@ -132,7 +132,7 @@ EDEN_AIR_BOMBER:
 		Palette: td_temperat
 
 EDEN_AIR_BOMBER_ADVANCED:
-	Inherits: EDEN_AIR_BOMBER
+	Inherits: SKYLYNX_LASER
 	Tooltip:
 		Name: Eden Advanced Attack Bomber
 
